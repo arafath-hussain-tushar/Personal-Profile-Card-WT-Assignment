@@ -1,0 +1,105 @@
+body{
+    background-color: #eaf2f8;
+    background-image: linear-gradient(
+        to right,
+        #eaf2f8,
+        #d5e8f6
+    );
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+.profile-card{
+    background-image: linear-gradient(
+        135deg,
+        #12304a,
+        #176b87
+    );
+    width: 420px;
+    height: auto;
+
+    margin: 10px auto;
+    padding: 0;
+
+    border: 2px solid #d6e4f0;
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(20, 60, 100, 0.15);
+}
+
+.card-header{
+    padding: 30px 20px;
+    border-radius: 18px 18px 0 0;
+}
+
+
+.profile-image{
+    width: 140px;
+    height: 140px;
+
+    border: 5px solid #7b868d;
+    border-radius: 50%;
+
+    margin: 10px auto;
+}
+
+.card-header h1{
+    color: white;
+    font-size: 28px;
+    margin: 15px 0 5px;
+}
+
+.profession{
+    color: white;
+    font-size: 15px;
+    margin: 5px;
+}
+
+.card-content{
+    padding: 10px 25px;
+    text-align: left;
+}
+
+.card-content h2{
+    color: white;
+    font-size: 19px;
+
+    border-left: 4px solid #7b868d;
+    padding-left: 10px;
+
+    margin-top: 0px;
+}
+
+.card-content p{
+    color: #e8e7e6;
+    font-size: 14px;
+    line-height: 1.0;
+}
+
+
+.intro{
+    text-align: justify;
+}
+
+.divider{
+    border-bottom: 1px solid #dce7ef;
+    margin: 20px 0;
+}
+
+.card-footer{
+    background-color: #f0f7fa;
+    color: #176b87;
+
+    padding: 15px;
+    margin-top: 10px;
+
+    border-radius: 0 0 18px 18px;
+    text-align: center;
+
+    font-weight: bold;
+    letter-spacing: 2px;
+}
